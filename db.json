@@ -1,0 +1,15 @@
+{
+    "recipes": [
+      {
+        "id": 1,
+        "title": "Pasta",
+        "ingredients": "Pasta, Tomato Sauce, Cheese"
+      },
+      {
+        "id": 2,
+        "title": "Omelette",
+        "ingredients": "Eggs, Salt, Pepper"
+      }
+    ]
+  }
+  
